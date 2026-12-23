@@ -4,7 +4,7 @@ title: Mossy Meadow terms of use
 
 # Mossy Meadow terms of use
 
-Last updated: December 9, 2026
+Last updated: December 23, 2026
 
 Mossy Meadow is made by Hussain Shirazi ("we"). Contact: hussainshirazi100@gmail.com.
 
@@ -26,7 +26,7 @@ Acorns are found in the game and spent in its shop. They can't be bought, sold o
 Purchases are handled by Google Play, so Google Play's refund policy applies. For anything else, write to hussainshirazi100@gmail.com. If you live in the EU, the UK or another place whose consumer laws give you more rights, nothing in these terms limits them.
 
 ## Your progress
-Your progress is kept on your phone (and in Android's own backup if that is on). We can't see it, so we can't recover it if it is lost.
+Your progress is kept on your phone (and in your Google account while you are signed in to Google Play Games, and in Android's own backup if that is on). We can't see it, so we can't recover it if it is lost.
 
 ## Later parts
 Mossy Meadow is the first part of Ember's story. The code shown after its ending is meant for later parts; we don't promise that they will be made, or when.

@@ -1,0 +1,145 @@
+<!doctype html>
+<!-- The page of a friend's race (docs/DECISIONS.md "Race a friend"), served at
+     https://hussainshirazi.github.io/mossy-meadow/race. What the friend sent stands after the "#"
+     of its address, which a browser never tells the site: this page hands it to the game, or leads
+     to the store. It loads nothing else and keeps nothing. It is written in English, and says the
+     same in the first of the browser's languages that the game speaks ("words", below). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title id="title">A race in Mossy Meadow</title>
+<meta property="og:title" content="A race in Mossy Meadow">
+<meta property="og:description" content="Run the level beside a friend's ghost.">
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+    box-sizing: border-box; background: #120c08; color: #fbf1d9; text-align: center;
+    font: 18px/1.5 Georgia, "Times New Roman", serif;
+  }
+  main { max-width: 26em; }
+  h1 { font-size: 1.9em; line-height: 1.2; margin: 0 0 .5em; }
+  p { margin: 0 0 1.2em; }
+  p.small { font-size: .84em; opacity: .8; }
+  a.button {
+    display: block; margin: 0 0 14px; padding: 15px 20px; border: 2px solid #e8b84b;
+    border-radius: 30px; color: #fbf1d9; font-weight: bold; text-decoration: none;
+  }
+  a.first { background: #e8b84b; color: #241a10; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="wants">A friend wants to race you</h1>
+  <p id="how">Their fox runs beside yours, faint as a ghost. Be first at the end!</p>
+  <p id="lost" hidden>Part of this link is missing. Ask your friend to send it again.</p>
+  <a class="button first" id="open" hidden>Open in Mossy Meadow</a>
+  <a class="button" id="store" href="https://play.google.com/store/apps/details?id=com.hussain.mossymeadow">Get Mossy Meadow</a>
+  <p class="small" id="after">New to the game? Get it, play the first steps, then tap your friend's link again.</p>
+  <p class="small" id="phone" hidden>Mossy Meadow is a game for Android phones and tablets: open this link on one.</p>
+</main>
+<script type="application/json" id="words">
+{
+  "de": {
+    "title": "Ein Rennen in Mossy Meadow",
+    "wants": "Du wurdest zum Rennen herausgefordert",
+    "how": "Der andere Fuchs läuft neben dir, blass wie ein Geist. Sei zuerst im Ziel!",
+    "lost": "Ein Teil dieses Links fehlt. Lass ihn dir noch einmal schicken.",
+    "open": "In Mossy Meadow öffnen",
+    "store": "Mossy Meadow holen",
+    "after": "Neu im Spiel? Hol es dir, spiel den Anfang und tipp dann noch einmal auf den Link.",
+    "phone": "Mossy Meadow ist ein Spiel für Handys und Tablets mit Android: Öffne diesen Link auf einem davon."
+  },
+  "es": {
+    "title": "Una carrera en Mossy Meadow",
+    "wants": "Te retan a una carrera",
+    "how": "El otro zorro corre a tu lado, tenue como un fantasma. ¡Llega primero al final!",
+    "lost": "Falta una parte de este enlace. Pide que te lo envíen otra vez.",
+    "open": "Abrir en Mossy Meadow",
+    "store": "Conseguir Mossy Meadow",
+    "after": "¿Es tu primera vez? Consigue el juego, juega el principio y vuelve a tocar el enlace.",
+    "phone": "Mossy Meadow es un juego para teléfonos y tabletas Android: abre este enlace en uno de ellos."
+  },
+  "fr": {
+    "title": "Une course dans Mossy Meadow",
+    "wants": "On te défie à la course",
+    "how": "L'autre renard court à côté de toi, pâle comme un fantôme. Arrive en premier !",
+    "lost": "Il manque une partie de ce lien. Demande qu'on te le renvoie.",
+    "open": "Ouvrir dans Mossy Meadow",
+    "store": "Obtenir Mossy Meadow",
+    "after": "Première partie ? Installe le jeu, joue le début, puis touche de nouveau le lien.",
+    "phone": "Mossy Meadow est un jeu pour téléphones et tablettes Android : ouvre ce lien sur l'un d'eux."
+  },
+  "id": {
+    "title": "Balapan di Mossy Meadow",
+    "wants": "Temanmu mengajakmu balapan",
+    "how": "Rubah temanmu berlari di sampingmu, samar seperti hantu. Sampailah lebih dulu!",
+    "lost": "Sebagian tautan ini hilang. Minta temanmu mengirimnya lagi.",
+    "open": "Buka di Mossy Meadow",
+    "store": "Dapatkan Mossy Meadow",
+    "after": "Baru di game ini? Pasang, mainkan bagian awalnya, lalu ketuk lagi tautan dari temanmu.",
+    "phone": "Mossy Meadow adalah game untuk ponsel dan tablet Android: buka tautan ini di sana."
+  },
+  "it": {
+    "title": "Una sfida in Mossy Meadow",
+    "wants": "Una sfida per te",
+    "how": "L'altra volpe corre accanto a te, tenue come un fantasma. Arriva prima tu!",
+    "lost": "Manca una parte di questo link. Chiedi di mandartelo di nuovo.",
+    "open": "Apri in Mossy Meadow",
+    "store": "Scarica Mossy Meadow",
+    "after": "È la tua prima volta? Scarica il gioco, gioca l'inizio, poi tocca di nuovo il link.",
+    "phone": "Mossy Meadow è un gioco per telefoni e tablet Android: apri questo link su uno di essi."
+  },
+  "pt": {
+    "title": "Uma corrida em Mossy Meadow",
+    "wants": "Desafiaram você para uma corrida",
+    "how": "A outra raposa corre ao seu lado, pálida como um fantasma. Chegue primeiro!",
+    "lost": "Falta uma parte deste link. Peça para enviarem de novo.",
+    "open": "Abrir no Mossy Meadow",
+    "store": "Baixar Mossy Meadow",
+    "after": "É a sua primeira vez? Baixe o jogo, jogue o começo e toque de novo no link.",
+    "phone": "Mossy Meadow é um jogo para celulares e tablets Android: abra este link em um deles."
+  },
+  "tr": {
+    "title": "Mossy Meadow'da bir yarış",
+    "wants": "Arkadaşın seninle yarışmak istiyor",
+    "how": "Arkadaşının tilkisi hayalet gibi soluk, yanında koşuyor. Sona ilk sen var!",
+    "lost": "Bu bağlantının bir kısmı eksik. Arkadaşından yeniden göndermesini iste.",
+    "open": "Mossy Meadow'da aç",
+    "store": "Mossy Meadow'u indir",
+    "after": "Oyunda yeni misin? İndir, başını oyna, sonra arkadaşının bağlantısına yeniden dokun.",
+    "phone": "Mossy Meadow, Android telefonlar ve tabletler için bir oyun: bu bağlantıyı onlardan birinde aç."
+  }
+}
+</script>
+<script>
+  const words = JSON.parse(document.getElementById('words').textContent);
+  const language = (navigator.languages || [navigator.language])
+    .map((wanted) => wanted.toLowerCase().split('-')[0])
+    .find((code) => code === 'en' || code in words);
+  if (language in words) {
+    document.documentElement.lang = language;
+    for (const [id, phrase] of Object.entries(words[language])) {
+      document.getElementById(id).textContent = phrase;
+    }
+  }
+
+  const sent = location.hash.slice(1);
+  const whole = /^[A-Za-z0-9_-]{8,16000}$/.test(sent);
+  const show = (id, shown) => { document.getElementById(id).hidden = !shown; };
+  const onAndroid = /Android/i.test(navigator.userAgent);
+  show('how', whole);
+  show('lost', !whole);
+  show('phone', !onAndroid);
+  if (whole && onAndroid) {
+    const open = document.getElementById('open');
+    open.href = 'intent://race/' + sent +
+      '#Intent;scheme=mossymeadow;package=com.hussain.mossymeadow;end';
+    show('open', true);
+  }
+</script>
+</body>
+</html>
